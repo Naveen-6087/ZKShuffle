@@ -1,0 +1,6 @@
+[package]
+name = "fair_card_game"
+type = "bin"
+authors = [""]
+
+[dependencies]

@@ -1,0 +1,34 @@
+# Noir build artifacts
+target/
+*.gz
+
+# Barretenberg artifacts
+vk
+proof
+*.sol
+
+# Documentation (as requested)
+*.md
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Environment files
+.env
+.env.local
